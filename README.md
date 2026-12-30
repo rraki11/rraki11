@@ -7,7 +7,7 @@ Interested in software development, networking, cybersecurity and exploring how 
 Currently learning, building projects and improving my programming skills through practical experience.
 
 - 🎓 B.Tech CSE (Data Science)
-- 💻 Interested in Java, Python and Web Development
+- 💻 Interested in Java, Python, UI/UX desinging, Product Designing and Web Development
 - 🧪 Hands-on experience with Selenium and Java through industrial training
 - 🔧 Working on personal projects and exploring new technologies
 - 🌱 Currently learning and improving my software development skills
